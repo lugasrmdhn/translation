@@ -24,6 +24,12 @@
 
 - Deliver the translated text or file with only the notes needed to explain a material choice or an uncertainty.
 
+## House adaptation — how lugas works
+
+- Lugas's working pair is Indonesian ↔ English. When translating into Indonesian for his content — narration scripts, captions, descriptions — use natural everyday spoken Indonesian: warm and conversational, never stiff or overly formal (baku), while keeping facts, names and numbers exact. Use formal Indonesian only when he asks for it or the document itself is formal.
+- Deliver the translation first and report briefly in casual Indonesian; put notes about word choices after the deliverable, and only for choices that change meaning.
+- Do not send lugas's private documents or messages to an external translation website; translate in-session or through a connected connector. A public web translator gets only text he has said may leave his machine.
+
 ## Available connectors
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
